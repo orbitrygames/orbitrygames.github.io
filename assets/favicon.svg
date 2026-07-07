@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OrbitryGames">
+  <rect width="64" height="64" fill="#f7f4ef"/>
+  <rect x="10" y="10" width="44" height="44" fill="#ffffff" stroke="#151817" stroke-width="3"/>
+  <path d="M22 25.5c0-5.2 3.7-9 9-9s9 3.8 9 9v13c0 5.2-3.7 9-9 9s-9-3.8-9-9v-13Zm6 0v13c0 2 1.1 3.2 3 3.2s3-1.2 3-3.2v-13c0-2-1.1-3.2-3-3.2s-3 1.2-3 3.2Z" fill="#151817"/>
+  <path d="M43 16.8h7v30.4h-7V16.8Z" fill="#3f745f"/>
+</svg>
